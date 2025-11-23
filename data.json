@@ -1,0 +1,19 @@
+{
+    "transactions": [
+        {
+            "type": "income",
+            "category": "My Salary",
+            "amount": 100.0
+        },
+        {
+            "type": "expense",
+            "category": "Bike",
+            "amount": 200.0
+        },
+        {
+            "type": "income",
+            "category": "Bounce",
+            "amount": 150.0
+        }
+    ]
+}

@@ -1,0 +1,8 @@
+type,amount,category,description,date
+income,500.0,100,,
+expense,150.0,40,,
+income,10000.0,50,,
+expense,200.0,Mobile Phone Fix,,
+income,100.0,32,,2025-11-23
+income,5000.0,Bike,,2025-11-23
+expense,200.0,Sandwtech,,2025-11-23
